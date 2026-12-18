@@ -1,3 +1,13 @@
+![Accessible learning](project-header.svg)
+
+# Accessible learning
+
+An inclusive learning interface built with React, TypeScript and Vite.
+
+Run `npm install` then `npm run dev` locally. Check keyboard focus, labels and text alternatives. Do not embed private provider credentials in a public web build.
+
+---
+
 
 # Inclusive AI Learning Hub
 
